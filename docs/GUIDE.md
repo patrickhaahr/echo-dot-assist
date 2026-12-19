@@ -454,7 +454,8 @@ Beyond the README's two figures:
 - **Wake sound**: Alexa's own where the firmware has it; the Echo Show 8 1st gen has none and plays hassmic's short blip
   (or one of your own: "Your own sounds", below). On the Echo Show 8 (1st and 2nd gen), the Show 5 2nd gen and the Echo Input a sound
   after a pause starts 0.35 s late: the speaker takes that long to switch on and swallowed the start. The Echo Show 5
-  1st gen loses nothing and plays it at once.
+  1st gen loses nothing and plays it at once. If the wake sound covers your first words, try the
+  [150 ms two-note chime](sounds/echo-wake.wav). Upload it as the wake sound and keep its original volume.
 - **Your own sounds**: the settings page's "Sounds" card (Voice) replaces any of the Echo's sounds with one of yours:
   the wake sound, the action button, microphone off and on, the volume keys, Bluetooth connected and disconnected,
   Identify, and Drop In's chimes and ringtones (the timer's sound is "Timer sound", above). "Upload…" takes any file
